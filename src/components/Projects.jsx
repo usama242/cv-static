@@ -14,7 +14,7 @@ export default function Projects({
   const currentDeck = buildProjectsDeck(currentProjGroup.items || [], ui);
 
   return (
-    <section id="projects" className="py-20 px-6 relative z-10">
+    <section id="projects" tabIndex={-1} className="py-20 px-6 relative z-10">
       <div className="max-w-7xl mx-auto space-y-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>

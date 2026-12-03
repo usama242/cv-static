@@ -6,7 +6,7 @@ export default function Education({ degrees = [], scholarships = [], ui, educati
   const schGridCols = scholarships.length === 1 ? "max-w-xl mx-auto" : scholarships.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3";
 
   return (
-    <section id="education" className="py-20 px-6 relative z-10">
+    <section id="education" tabIndex={-1} className="py-20 px-6 relative z-10">
       <div className="max-w-7xl mx-auto space-y-12">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-500 dark:text-amber-400">{ui.education.eyebrow}</p>

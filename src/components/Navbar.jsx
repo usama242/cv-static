@@ -12,9 +12,59 @@ export default function Navbar({
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef(null);
+  const navRef = useRef(null);
 
   const currentResume = getActiveResume(personal, lang);
   const allResumes = getAllResumes(personal, lang);
+
+  // Scrollspy: sync aria-current with native :target-current or IntersectionObserver fallback
+  useEffect(() => {
+    const navEl = navRef.current;
+    if (!navEl) return;
+
+    const navLinks = Array.from(navEl.querySelectorAll('a[href^="#"]'));
+    const supportsScrollTargetGroup =
+      typeof CSS !== 'undefined' && typeof CSS.supports === 'function' && CSS.supports('scroll-target-group: auto');
+
+    if (supportsScrollTargetGroup) {
+      const syncAriaCurrent = () => {
+        const currentLink = navEl.querySelector('a:target-current');
+        navLinks.forEach((link) => {
+          link.setAttribute('aria-current', link === currentLink ? 'true' : 'false');
+        });
+      };
+      syncAriaCurrent();
+      document.addEventListener('scrollend', syncAriaCurrent, { passive: true });
+      return () => {
+        document.removeEventListener('scrollend', syncAriaCurrent);
+      };
+    }
+
+    const sections = navLinks
+      .map((link) => document.getElementById(link.getAttribute('href').slice(1)))
+      .filter(Boolean);
+
+    if (sections.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navLinks.forEach((link) => {
+              const isActive = link.getAttribute('href') === `#${id}`;
+              link.classList.toggle('target-current', isActive);
+              link.setAttribute('aria-current', String(isActive));
+            });
+          }
+        });
+      },
+      { rootMargin: '-50% 0px -50% 0px', threshold: 0 }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
 
   // Close dropdown on outside click or Escape key
   useEffect(() => {
@@ -49,13 +99,23 @@ export default function Navbar({
           </span>
         </a>
 
-        <nav className="hidden lg:flex items-center gap-6 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
-          <a href="#overview" className="hover:text-slate-950 dark:hover:text-white transition">{ui.nav.overview}</a>
-          <a href="#experience" className="hover:text-slate-950 dark:hover:text-white transition">{ui.nav.experience}</a>
-          <a href="#education" className="hover:text-slate-950 dark:hover:text-white transition">{ui.nav.credentials}</a>
-          <a href="#skills" className="hover:text-slate-950 dark:hover:text-white transition">{ui.nav.arsenal}</a>
-          <a href="#projects" className="hover:text-slate-950 dark:hover:text-white transition">{ui.nav.projects}</a>
-          <a href="#interests" className="hover:text-slate-950 dark:hover:text-white transition">{ui.nav.lifestyle}</a>
+        <nav ref={navRef} className="hidden lg:flex items-center gap-6 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+          {[
+            { href: "#overview", label: ui.nav.overview },
+            { href: "#experience", label: ui.nav.experience },
+            { href: "#education", label: ui.nav.credentials },
+            { href: "#skills", label: ui.nav.arsenal },
+            { href: "#projects", label: ui.nav.projects },
+            { href: "#interests", label: ui.nav.lifestyle },
+          ].map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="relative py-1 hover:text-slate-950 dark:hover:text-white transition after:content-[''] after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-0.5 after:rounded-full after:bg-gradient-to-r after:from-sky-500 after:to-indigo-500 after:scale-x-0 after:opacity-0 after:transition-all after:duration-200"
+            >
+              {item.label}
+            </a>
+          ))}
         </nav>
 
         <div className="flex items-center gap-2.5">

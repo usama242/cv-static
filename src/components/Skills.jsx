@@ -6,7 +6,7 @@ export default function Skills({ skills = [], ui, lang, activeSkillIdx, setActiv
   const currentSkillGroup = skills[activeSkillIdx] || skills[0] || { category: "", items: [] };
 
   return (
-    <section id="skills" className="py-20 px-6 relative z-10">
+    <section id="skills" tabIndex={-1} className="py-20 px-6 relative z-10">
       <div className="max-w-7xl mx-auto space-y-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>

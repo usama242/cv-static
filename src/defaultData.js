@@ -309,28 +309,8 @@ export const DEFAULT_DATA = {
   ],
   "projects": [
     {
-        "category": "Developer Github",
+        "category": "DevOps GitHub",
         "items": [
-            {
-                "text": "This current website",
-                "badge": "Portfolio & Web",
-                "description": "The personal portfolio and interactive CV web application you are viewing now. Built with React, Vite, and Tailwind CSS.",
-                "tags": [
-                    "React",
-                    "Vite",
-                    "Tailwind CSS",
-                    "Framer Motion",
-                    "i18n"
-                ],
-                "highlights": [
-                    "Engineered a high-performance personal portfolio featuring dynamic JSON-driven localization in English, Italian, and Spanish.",
-                    "Implemented interactive 3D modal decks, light/dark theme switching, live experience uptime counters, and smooth Framer Motion animations.",
-                    "Technologies used: React 18, Vite, Tailwind CSS, Framer Motion, and FontAwesome icons."
-                ],
-                "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80",
-                "url": "https://github.com/usama242/cv-static",
-                "icon": "fas fa-globe"
-            },
             {
                 "text": "GitOps continuous delivery with Argo CD",
                 "badge": "GitOps & K8s",
@@ -480,6 +460,31 @@ export const DEFAULT_DATA = {
                 "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
                 "url": "https://github.com/usama242/Predict_Customer_Churn",
                 "icon": "fab fa-microsoft"
+            }
+        ]
+    },
+    {
+        "category": "Frontend GitHub",
+        "items": [
+            {
+                "text": "This current website",
+                "badge": "Portfolio & Web",
+                "description": "The personal portfolio and interactive CV web application you are viewing now. Built with React, Vite, and Tailwind CSS.",
+                "tags": [
+                    "React",
+                    "Vite",
+                    "Tailwind CSS",
+                    "Framer Motion",
+                    "i18n"
+                ],
+                "highlights": [
+                    "Engineered a high-performance personal portfolio featuring dynamic JSON-driven localization in English, Italian, and Spanish.",
+                    "Implemented interactive 3D modal decks, light/dark theme switching, live experience uptime counters, and smooth Framer Motion animations.",
+                    "Technologies used: React 18, Vite, Tailwind CSS, Framer Motion, and FontAwesome icons."
+                ],
+                "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80",
+                "url": "https://github.com/usama242/cv-static",
+                "icon": "fas fa-globe"
             },
             {
                 "text": "Online travel app using multiple APIs",

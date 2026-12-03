@@ -6,6 +6,29 @@
   html {
     scroll-behavior: smooth;
   }
+
+  section[id] {
+    scroll-margin-top: 4rem;
+  }
+}
+
+/* Native CSS Scrollspy + IntersectionObserver fallback */
+header nav {
+  scroll-target-group: auto;
+}
+
+header nav a:is(:target-current, .target-current) {
+  color: #0284c7;
+  font-weight: 700;
+}
+
+html.dark header nav a:is(:target-current, .target-current) {
+  color: #38bdf8;
+}
+
+header nav a:is(:target-current, .target-current)::after {
+  transform: scaleX(1);
+  opacity: 1;
 }
 
 /* Custom Apple Mesh Gradients & Scrollbar */

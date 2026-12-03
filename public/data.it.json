@@ -470,28 +470,8 @@
   ],
   "projects": [
     {
-      "category": "Sviluppatore Github",
+      "category": "DevOps GitHub",
       "items": [
-        {
-          "text": "Questo sito web",
-          "badge": "Portfolio & Web",
-          "description": "L'applicazione web portfolio e CV interattivo che stai visualizzando ora. Sviluppata con React, Vite e Tailwind CSS.",
-          "tags": [
-            "React",
-            "Vite",
-            "Tailwind CSS",
-            "Framer Motion",
-            "i18n"
-          ],
-          "highlights": [
-            "Sviluppato un portfolio personale ad alte prestazioni con localizzazione dinamica basata su JSON in inglese, italiano e spagnolo.",
-            "Implementate schede modali 3D interattive, passaggio tra tema chiaro/scuro, contatore live dell'esperienza e animazioni fluide con Framer Motion.",
-            "Tecnologie utilizzate: React 18, Vite, Tailwind CSS, Framer Motion e icone FontAwesome."
-          ],
-          "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80",
-          "url": "https://github.com/usama242/cv-static",
-          "icon": "fas fa-globe"
-        },
         {
           "text": "Consegna continua GitOps con Argo CD",
           "badge": "GitOps & K8s",
@@ -641,6 +621,31 @@
           "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
           "url": "https://github.com/usama242/Predict_Customer_Churn",
           "icon": "fab fa-microsoft"
+        }
+      ]
+    },
+    {
+      "category": "Frontend GitHub",
+      "items": [
+        {
+          "text": "Questo sito web",
+          "badge": "Portfolio & Web",
+          "description": "L'applicazione web portfolio e CV interattivo che stai visualizzando ora. Sviluppata con React, Vite e Tailwind CSS.",
+          "tags": [
+            "React",
+            "Vite",
+            "Tailwind CSS",
+            "Framer Motion",
+            "i18n"
+          ],
+          "highlights": [
+            "Sviluppato un portfolio personale ad alte prestazioni con localizzazione dinamica basata su JSON in inglese, italiano e spagnolo.",
+            "Implementate schede modali 3D interattive, passaggio tra tema chiaro/scuro, contatore live dell'esperienza e animazioni fluide con Framer Motion.",
+            "Tecnologie utilizzate: React 18, Vite, Tailwind CSS, Framer Motion e icone FontAwesome."
+          ],
+          "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80",
+          "url": "https://github.com/usama242/cv-static",
+          "icon": "fas fa-globe"
         },
         {
           "text": "App di viaggi online che utilizza più API",

@@ -470,28 +470,8 @@
   ],
   "projects": [
     {
-      "category": "Desarrollador Github",
+      "category": "DevOps GitHub",
       "items": [
-        {
-          "text": "Este sitio web",
-          "badge": "Portafolio & Web",
-          "description": "El portafolio personal y CV interactivo que estás visitando ahora. Desarrollado con React, Vite y Tailwind CSS.",
-          "tags": [
-            "React",
-            "Vite",
-            "Tailwind CSS",
-            "Framer Motion",
-            "i18n"
-          ],
-          "highlights": [
-            "Diseño de un portafolio personal de alto rendimiento con localización dinámica basada en JSON en inglés, italiano y español.",
-            "Implementación de tarjetas modales 3D interactivas, alternancia de modo claro/oscuro, contador de experiencia en vivo y animaciones fluidas con Framer Motion.",
-            "Tecnologías utilizadas: React 18, Vite, Tailwind CSS, Framer Motion e iconos de FontAwesome."
-          ],
-          "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80",
-          "url": "https://github.com/usama242/cv-static",
-          "icon": "fas fa-globe"
-        },
         {
           "text": "Entrega continua GitOps con Argo CD",
           "badge": "GitOps & K8s",
@@ -641,6 +621,31 @@
           "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
           "url": "https://github.com/usama242/Predict_Customer_Churn",
           "icon": "fab fa-microsoft"
+        }
+      ]
+    },
+    {
+      "category": "Frontend GitHub",
+      "items": [
+        {
+          "text": "Este sitio web",
+          "badge": "Portafolio & Web",
+          "description": "El portafolio personal y CV interactivo que estás visitando ahora. Desarrollado con React, Vite y Tailwind CSS.",
+          "tags": [
+            "React",
+            "Vite",
+            "Tailwind CSS",
+            "Framer Motion",
+            "i18n"
+          ],
+          "highlights": [
+            "Diseño de un portafolio personal de alto rendimiento con localización dinámica basada en JSON en inglés, italiano y español.",
+            "Implementación de tarjetas modales 3D interactivas, alternancia de modo claro/oscuro, contador de experiencia en vivo y animaciones fluidas con Framer Motion.",
+            "Tecnologías utilizadas: React 18, Vite, Tailwind CSS, Framer Motion e iconos de FontAwesome."
+          ],
+          "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80",
+          "url": "https://github.com/usama242/cv-static",
+          "icon": "fas fa-globe"
         },
         {
           "text": "Aplicación de viajes en línea que utiliza múltiples API",

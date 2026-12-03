@@ -4,7 +4,7 @@ import { INTEREST_IMAGES, getBentoSpan } from '../constants/visuals';
 
 export default function Interests({ interests = [], ui }) {
     return (
-        <section id="interests" className="py-20 px-6 relative z-10">
+        <section id="interests" tabIndex={-1} className="py-20 px-6 relative z-10">
             <div className="max-w-7xl mx-auto space-y-10">
                 <div>
                     <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-600 dark:text-sky-400">{ui.interests.eyebrow}</p>

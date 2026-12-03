@@ -11,7 +11,7 @@ export default function Overview({ data, ui, clock, experienceDeck, openModalDec
   const hasHighlight = highlight && highlight.enabled !== false && (highlight.value || highlight.badge);
 
   return (
-    <section id="overview" className="py-20 px-6 relative z-10">
+    <section id="overview" tabIndex={-1} className="py-20 px-6 relative z-10">
       <div className="max-w-7xl mx-auto space-y-10">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-600 dark:text-sky-400">{eyebrow}</p>
